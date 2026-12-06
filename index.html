@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Syne:wght@400;500;600;700;800&family=Outfit:wght@200;300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/home.css?v=20261206c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -207,7 +207,7 @@
       </div>
       <p style="font-size:15px;font-weight:300;color:var(--muted);max-width:300px;line-height:1.8;">These are the products on the table right now. Different categories, same standard: focused, useful, and intentional.</p>
     </div>
-    <div class="watchface-grid">
+    <div class="product-grid">
       <div class="product-card-main product-card-face face-glance reveal">
         <div class="face-visual">
           <div class="pv-glow face-glow"></div>
@@ -236,10 +236,10 @@
               </svg>
               Get on Google Play
             </a>
-            <button type="button" class="btn-store btn-secondary btn-preview" data-video="4pl8F5IDs8A" data-title="Glance Dial preview video" aria-label="Play the Glance Dial preview video">
+            <a href="https://www.youtube.com/watch?v=4pl8F5IDs8A" target="_blank" rel="noopener noreferrer" class="btn-store btn-secondary btn-preview" data-video="4pl8F5IDs8A" data-title="Glance Dial preview video" aria-label="Play the Glance Dial preview video">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
               Watch Preview
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -277,47 +277,17 @@
               </svg>
               Get on Google Play
             </a>
-            <button type="button" class="btn-store btn-secondary btn-preview" data-video="m82BEfoPcCI" data-title="Midnight Skies preview video" aria-label="Play the Midnight Skies preview video">
+            <a href="https://www.youtube.com/watch?v=m82BEfoPcCI" target="_blank" rel="noopener noreferrer" class="btn-store btn-secondary btn-preview" data-video="m82BEfoPcCI" data-title="Midnight Skies preview video" aria-label="Play the Midnight Skies preview video">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
               Watch Preview
-            </button>
+            </a>
           </div>
         </div>
       </div>
-    </div>
 
-    <div class="product-card-main product-card-beta reveal">
-      <div class="product-card-inner">
-        <div class="product-info">
-          <div>
-            <div class="product-badge beta"><div class="product-badge-dot"></div>Public Beta &middot; Work in Progress</div>
-            <h3 class="product-name">Trapper&rsquo;s<br>Edge</h3>
-            <p class="product-tagline">A trading journal and risk-sizing cockpit for planning trades, logging results, and reviewing your own history. Built around disciplined decision-making while it continues to evolve in Beta.</p>
-            <div class="feature-kicker">Top Beta Features</div>
-            <ul class="product-features">
-              <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Trade journal for swing and intraday trades, with edit, grading, and review flow</li>
-              <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Guided trade flow with risk rails, position sizing, and plan-based gates</li>
-              <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Market regime context across Aggressive, Cautious, and Defensive modes</li>
-              <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Edge Intelligence analytics over closed trades, setup scorecards, and rolling stats</li>
-              <li><div class="feat-icon amber"><svg viewBox="0 0 12 12" stroke="#F59E0B" fill="none" stroke-width="1.3"><path d="M6 1L7.2 4.3H11L8.2 6.5L9.4 10L6 8L2.6 10L3.8 6.5L1 4.3H4.8Z"/></svg></div><span><strong style="color:var(--white-soft);font-weight:500;">Beta note</strong> &mdash; active work in progress for testing, polish, and product refinement</span></li>
-            </ul>
-          </div>
-          <div class="product-actions">
-            <a href="https://trappersedge.com" target="_blank" rel="noopener noreferrer" class="btn-store">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              Open Beta
-            </a>
-            <button type="button" class="btn-store btn-secondary btn-preview" data-video="4672tnjfyxA" data-title="Trapper's Edge preview video" aria-label="Play the Trapper's Edge preview video">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
-              Watch Preview
-            </button>
-          </div>
-          <p class="product-disclaimer">Personal planning and journaling tool. It does not place trades or provide investment advice.</p>
-        </div>
-        <div class="product-visual trappers-visual">
-          <div class="pv-glow beta-glow"></div>
+      <div class="product-card-main product-card-face face-trappers reveal">
+        <div class="face-visual">
+          <div class="pv-glow face-glow"></div>
           <div class="trade-cockpit" aria-hidden="true">
             <div class="cockpit-bar">
               <div>
@@ -354,68 +324,70 @@
           </div>
           <span class="product-platform">Web App &middot; PWA &middot; Public Beta</span>
         </div>
-      </div>
-    </div>
-
-    <div class="product-card-main reveal">
-      <div class="product-card-inner">
-        <div class="product-info">
-          <div>
-            <div class="product-badge"><div class="product-badge-dot"></div>Live on Google Play</div>
-            <h3 class="product-name">Safety Strobe:<br>Wear OS Light</h3>
-            <p class="product-tagline">A safety strobe and flashlight for low-light movement on Wear OS, with a phone companion for remote control. Simple, immediate, and built to keep you visible.</p>
-            <ul class="product-features">
-              <li><div class="feat-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Strobe, Steady, and Breathing pulse modes with adjustable speed in Safety Orange, Red, Cyan, or White</li>
-              <li><div class="feat-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Phone remote control, plus dual-device sync that strobes your phone&rsquo;s flash and screen with your watch</li>
-              <li><div class="feat-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Safety Tile and Flashlight complication to start the light without opening a menu</li>
-              <li>
-                <div class="feat-icon amber"><svg viewBox="0 0 12 12" stroke="#F59E0B" fill="none" stroke-width="1.3"><path d="M6 1L7.2 4.3H11L8.2 6.5L9.4 10L6 8L2.6 10L3.8 6.5L1 4.3H4.8Z"/></svg></div>
-                <span><strong style="color:var(--white-soft);font-weight:500;">Built for night runners and walkers</strong> &mdash; stay visible without touching your phone</span>
-              </li>
-            </ul>
-          </div>
+        <div class="face-info">
+          <div class="product-badge beta"><div class="product-badge-dot"></div>Public Beta &middot; Work in Progress</div>
+          <h3 class="product-name">Trapper&rsquo;s Edge</h3>
+          <p class="product-tagline">A trading journal and risk-sizing cockpit for planning trades, logging results, and reviewing your own history, built around disciplined decision-making.</p>
+          <ul class="product-features">
+            <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Trade journal for swing and intraday trades, with edit, grading, and review flow</li>
+            <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Guided trade flow with risk rails, position sizing, and plan-based gates</li>
+            <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Market regime context across Aggressive, Cautious, and Defensive modes</li>
+            <li><div class="feat-icon teal"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Edge Intelligence analytics over closed trades, setup scorecards, and rolling stats</li>
+          </ul>
+          <p class="product-disclaimer">Personal planning and journaling tool. It does not place trades or provide investment advice.</p>
           <div class="product-actions">
-            <a href="https://play.google.com/store/apps/details?id=com.mactaylor.strobelight" target="_blank" rel="noopener noreferrer" class="btn-store">
-              <svg class="google-play-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path class="play-blue" d="M3.6 2.2c-.34.32-.54.82-.54 1.45v16.7c0 .63.2 1.13.54 1.45l8.96-9.8L3.6 2.2z"/>
-                <path class="play-green" d="M13.18 11.32 16.1 8.1 5.1 1.88c-.54-.3-1.03-.31-1.4-.06l9.48 9.5z"/>
-                <path class="play-yellow" d="M13.18 12.68 3.7 22.18c.37.25.86.24 1.4-.06l11-6.22-2.92-3.22z"/>
-                <path class="play-red" d="M21.08 10.65 17.12 8.4 13.9 12l3.22 3.6 3.96-2.25c1.16-.66 1.16-2.04 0-2.7z"/>
+            <a href="https://trappersedge.com" target="_blank" rel="noopener noreferrer" class="btn-store">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
-              Get on Google Play
+              Open Beta
+            </a>
+            <a href="https://www.youtube.com/watch?v=4672tnjfyxA" target="_blank" rel="noopener noreferrer" class="btn-store btn-secondary btn-preview" data-video="4672tnjfyxA" data-title="Trapper's Edge preview video" aria-label="Play the Trapper's Edge preview video">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              Watch Preview
             </a>
           </div>
         </div>
-        <div class="product-visual">
-          <div class="pv-glow"></div>
-          <div class="night-star" style="top:9%;left:14%;animation-delay:0s;"></div>
-          <div class="night-star" style="top:6%;left:62%;animation-delay:0.9s;"></div>
-          <div class="night-star" style="top:18%;left:84%;animation-delay:1.5s;"></div>
-          <div class="night-star" style="top:4%;left:38%;animation-delay:0.3s;"></div>
-          <div class="night-star" style="top:14%;left:72%;animation-delay:1.2s;"></div>
-          <div class="night-star" style="top:24%;left:22%;animation-delay:0.6s;"></div>
-          <div class="night-star" style="top:78%;left:18%;animation-delay:1.9s;width:1.5px;height:1.5px;"></div>
-          <div class="night-star" style="top:72%;left:78%;animation-delay:0.4s;width:1.5px;height:1.5px;"></div>
-          <div class="watch-mockup">
-            <div class="watch-band-top"></div>
-            <div class="watch-frame">
-              <div class="watch-crown"></div>
-              <div class="watch-screen">
-                <div class="strobe-scene">
-                  <div class="strobe-burst"></div>
-                  <div class="strobe-icon"><img src="assets/images/safety-strobe-icon.png" alt="Safety Strobe: Wear OS Light" width="512" height="512"></div>
-                </div>
+      </div>
+
+      <div class="product-card-main product-card-face face-strobe reveal">
+        <div class="face-visual">
+          <div class="pv-glow face-glow"></div>
+          <div class="night-star" style="top:12%;left:16%;animation-delay:0s;"></div>
+          <div class="night-star" style="top:8%;left:70%;animation-delay:0.8s;"></div>
+          <div class="night-star" style="top:80%;left:12%;animation-delay:0.4s;"></div>
+          <div class="night-star" style="top:74%;left:84%;animation-delay:1.2s;"></div>
+          <div class="round-watch">
+            <div class="round-watch-face">
+              <div class="strobe-scene">
+                <div class="strobe-burst"></div>
+                <div class="strobe-icon"><img src="assets/images/safety-strobe-icon.png" alt="Safety Strobe: Wear OS Light app icon" width="512" height="512" loading="lazy"></div>
               </div>
             </div>
-            <div class="watch-band-bottom"></div>
           </div>
-          <div class="safety-callout">
-            <div class="sc-icon">
-              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2L12 7H18L13.5 10.5L15.5 16L10 12.5L4.5 16L6.5 10.5L2 7H8L10 2Z" stroke="#F59E0B" stroke-width="1.4" stroke-linejoin="round"/></svg>
-            </div>
-            <div><div class="sc-label">Built For</div><div class="sc-body">Night runners &amp; walkers &mdash;<br>be visible, stay safe.</div></div>
+          <span class="product-platform">Wear OS + Android &middot; Watch &amp; Phone</span>
+        </div>
+        <div class="face-info">
+          <div class="product-badge"><div class="product-badge-dot"></div>Live on Google Play</div>
+          <h3 class="product-name">Safety Strobe: Wear OS Light</h3>
+          <p class="product-tagline">A safety strobe and flashlight for low-light movement on Wear OS, with a phone companion for remote control. Simple, immediate, and built to keep you visible.</p>
+          <ul class="product-features">
+            <li><div class="feat-icon amber"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Strobe, Steady, and Breathing pulse modes with adjustable speed in Safety Orange, Red, Cyan, or White</li>
+            <li><div class="feat-icon amber"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Phone remote control, plus dual-device sync that strobes your phone&rsquo;s flash and screen with your watch</li>
+            <li><div class="feat-icon amber"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Safety Tile and Flashlight complication to start the light without opening a menu</li>
+            <li><div class="feat-icon amber"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div>Built for night runners and walkers who need to stay visible without reaching for a phone</li>
+          </ul>
+          <div class="product-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.mactaylor.strobelight" target="_blank" rel="noopener noreferrer" class="btn-store">
+            <svg class="google-play-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path class="play-blue" d="M3.6 2.2c-.34.32-.54.82-.54 1.45v16.7c0 .63.2 1.13.54 1.45l8.96-9.8L3.6 2.2z"/>
+              <path class="play-green" d="M13.18 11.32 16.1 8.1 5.1 1.88c-.54-.3-1.03-.31-1.4-.06l9.48 9.5z"/>
+              <path class="play-yellow" d="M13.18 12.68 3.7 22.18c.37.25.86.24 1.4-.06l11-6.22-2.92-3.22z"/>
+              <path class="play-red" d="M21.08 10.65 17.12 8.4 13.9 12l3.22 3.6 3.96-2.25c1.16-.66 1.16-2.04 0-2.7z"/>
+            </svg>
+            Get on Google Play
+          </a>
           </div>
-          <span class="product-platform">Wear OS + Android &middot; Google Play</span>
         </div>
       </div>
     </div>
@@ -493,6 +465,6 @@
   </ul>
 </footer>
 
-<script src="assets/js/home.js" defer></script>
+<script src="assets/js/home.js?v=20261206c" defer></script>
 </body>
 </html>

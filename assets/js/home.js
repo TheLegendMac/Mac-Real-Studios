@@ -95,11 +95,13 @@ if(hb&&dr){
 document.addEventListener('touchstart',function(e){window._tY=e.touches[0].clientY;},{passive:true});
 if(dr){dr.addEventListener('touchmove',function(e){if(e.touches[0].clientY-window._tY>60)closeDrawer();},{passive:true});}
 
-// ── PRODUCT PREVIEW VIDEOS (load YouTube only on click) ──
+// ── PRODUCT PREVIEW VIDEOS (load YouTube only on click; links open YouTube if this script is unavailable) ──
 document.querySelectorAll('.btn-preview').forEach(function(btn){
-  btn.addEventListener('click',function(){
+  btn.addEventListener('click',function(e){
     var card=btn.closest('.product-card-main'),vis=card&&card.querySelector('.face-visual, .product-visual');
-    if(!vis||vis.classList.contains('is-playing'))return;
+    if(!vis||!btn.dataset.video)return; // fall back to opening YouTube
+    e.preventDefault();
+    if(vis.classList.contains('is-playing'))return;
     var wrap=document.createElement('div');wrap.className='face-video';
     var f=document.createElement('iframe');
     f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(btn.dataset.video)+'?autoplay=1&rel=0&playsinline=1';
@@ -108,7 +110,8 @@ document.querySelectorAll('.btn-preview').forEach(function(btn){
     f.allowFullscreen=true;
     f.referrerPolicy='strict-origin-when-cross-origin';
     wrap.appendChild(f);vis.appendChild(wrap);vis.classList.add('is-playing');
-    btn.disabled=true;btn.lastChild.textContent=' Playing ';
+    btn.classList.add('is-playing');btn.setAttribute('aria-disabled','true');btn.setAttribute('tabindex','-1');
+    btn.lastChild.textContent=' Playing ';
     f.focus();
   });
 });
